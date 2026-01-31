@@ -1,0 +1,326 @@
+[
+  {
+    "id": "prop_berlin_001",
+    "title": "Quiet Loft with Dedicated Workspace",
+    "location": {
+      "city": "Berlin",
+      "country": "Germany",
+      "neighborhood": "Kreuzberg",
+      "lat": 52.498,
+      "lng": 13.403
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1600&q=80"
+    ],
+    "rating": 4.86,
+    "reviewCount": 213,
+    "stayType": "entire_place",
+    "maxGuests": 3,
+    "bedrooms": 1,
+    "beds": 2,
+    "bathrooms": 1,
+    "amenities": ["wifi", "kitchen", "washer", "workspace", "coffee"],
+    "pricing": { "currency": "EUR", "nightly": 129 },
+    "host": { "id": "host_001", "name": "Mira", "isSuperhost": true, "badges": ["superhost", "fast_responder"], "responseRate": 0.98, "responseTimeHours": 2 },
+    "moodTags": ["work", "solo", "couple"]
+  },
+  {
+    "id": "prop_paris_002",
+    "title": "Romantic Studio Near the Seine",
+    "location": {
+      "city": "Paris",
+      "country": "France",
+      "neighborhood": "Le Marais",
+      "lat": 48.857,
+      "lng": 2.357
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1493666438817-866a91353ca9?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1502005097973-6a7082348e28?auto=format&fit=crop&w=1600&q=80"
+    ],
+    "rating": 4.73,
+    "reviewCount": 187,
+    "stayType": "entire_place",
+    "maxGuests": 2,
+    "bedrooms": 0,
+    "beds": 1,
+    "bathrooms": 1,
+    "amenities": ["wifi", "kitchen", "aircon", "elevator"],
+    "pricing": { "currency": "EUR", "nightly": 168 },
+    "host": { "id": "host_002", "name": "Noah", "isSuperhost": false, "badges": ["fast_responder"], "responseRate": 0.95, "responseTimeHours": 1 },
+    "moodTags": ["couple"]
+  },
+  {
+    "id": "prop_lisbon_003",
+    "title": "Sunny Family Apartment with Kitchen",
+    "location": {
+      "city": "Lisbon",
+      "country": "Portugal",
+      "neighborhood": "Alfama",
+      "lat": 38.712,
+      "lng": -9.129
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1549187774-b4e9b0445b41?auto=format&fit=crop&w=1600&q=80"
+    ],
+    "rating": 4.81,
+    "reviewCount": 141,
+    "stayType": "entire_place",
+    "maxGuests": 5,
+    "bedrooms": 2,
+    "beds": 3,
+    "bathrooms": 1,
+    "amenities": ["wifi", "kitchen", "washer", "crib", "highchair"],
+    "pricing": { "currency": "EUR", "nightly": 154 },
+    "host": { "id": "host_003", "name": "Ines", "isSuperhost": true, "badges": ["superhost"], "responseRate": 0.97, "responseTimeHours": 4 },
+    "moodTags": ["family"]
+  },
+  {
+    "id": "prop_london_004",
+    "title": "Central Room in a Calm Home",
+    "location": {
+      "city": "London",
+      "country": "United Kingdom",
+      "neighborhood": "Southwark",
+      "lat": 51.505,
+      "lng": -0.091
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1501183638710-841dd1904471?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1520880867055-1e30d1cb001c?auto=format&fit=crop&w=1600&q=80"
+    ],
+    "rating": 4.55,
+    "reviewCount": 92,
+    "stayType": "private_room",
+    "maxGuests": 1,
+    "bedrooms": 1,
+    "beds": 1,
+    "bathrooms": 1,
+    "amenities": ["wifi", "workspace", "coffee"],
+    "pricing": { "currency": "GBP", "nightly": 74 },
+    "host": { "id": "host_004", "name": "Aisha", "isSuperhost": false, "badges": [], "responseRate": 0.92, "responseTimeHours": 5 },
+    "moodTags": ["solo", "work"]
+  },
+  {
+    "id": "prop_barcelona_005",
+    "title": "Modern Flat with Balcony and Aircon",
+    "location": {
+      "city": "Barcelona",
+      "country": "Spain",
+      "neighborhood": "Eixample",
+      "lat": 41.389,
+      "lng": 2.164
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1501183638710-841dd1904471?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1493666438817-866a91353ca9?auto=format&fit=crop&w=1600&q=80"
+    ],
+    "rating": 4.67,
+    "reviewCount": 119,
+    "stayType": "entire_place",
+    "maxGuests": 4,
+    "bedrooms": 2,
+    "beds": 2,
+    "bathrooms": 1,
+    "amenities": ["wifi", "kitchen", "aircon", "balcony"],
+    "pricing": { "currency": "EUR", "nightly": 142 },
+    "host": { "id": "host_005", "name": "Leo", "isSuperhost": true, "badges": ["superhost", "fast_responder"], "responseRate": 0.99, "responseTimeHours": 1 },
+    "moodTags": ["family", "couple"]
+  },
+  {
+    "id": "prop_tokyo_006",
+    "title": "Compact Stay Near Transit + Fast Wi-Fi",
+    "location": {
+      "city": "Tokyo",
+      "country": "Japan",
+      "neighborhood": "Shinjuku",
+      "lat": 35.693,
+      "lng": 139.703
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1460317442991-0ec209397118?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=1600&q=80"
+    ],
+    "rating": 4.79,
+    "reviewCount": 256,
+    "stayType": "entire_place",
+    "maxGuests": 2,
+    "bedrooms": 1,
+    "beds": 1,
+    "bathrooms": 1,
+    "amenities": ["wifi", "workspace", "aircon", "elevator"],
+    "pricing": { "currency": "JPY", "nightly": 18500 },
+    "host": { "id": "host_006", "name": "Kenji", "isSuperhost": true, "badges": ["superhost"], "responseRate": 0.96, "responseTimeHours": 3 },
+    "moodTags": ["work", "solo", "couple"]
+  },
+  {
+    "id": "prop_bali_007",
+    "title": "Jungle Villa with Pool and Kitchen",
+    "location": {
+      "city": "Ubud",
+      "country": "Indonesia",
+      "neighborhood": "Penestanan",
+      "lat": -8.507,
+      "lng": 115.261
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1502005097973-6a7082348e28?auto=format&fit=crop&w=1600&q=80"
+    ],
+    "rating": 4.91,
+    "reviewCount": 311,
+    "stayType": "entire_place",
+    "maxGuests": 2,
+    "bedrooms": 1,
+    "beds": 1,
+    "bathrooms": 1,
+    "amenities": ["wifi", "pool", "kitchen", "aircon"],
+    "pricing": { "currency": "USD", "nightly": 122 },
+    "host": { "id": "host_007", "name": "Sari", "isSuperhost": true, "badges": ["superhost"], "responseRate": 0.97, "responseTimeHours": 2 },
+    "moodTags": ["couple", "solo"]
+  },
+  {
+    "id": "prop_newyork_008",
+    "title": "Stylish Apartment with Elevator",
+    "location": {
+      "city": "New York",
+      "country": "United States",
+      "neighborhood": "Williamsburg",
+      "lat": 40.717,
+      "lng": -73.957
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1600&q=80"
+    ],
+    "rating": 4.62,
+    "reviewCount": 201,
+    "stayType": "entire_place",
+    "maxGuests": 3,
+    "bedrooms": 1,
+    "beds": 1,
+    "bathrooms": 1,
+    "amenities": ["wifi", "kitchen", "elevator", "gym"],
+    "pricing": { "currency": "USD", "nightly": 219 },
+    "host": { "id": "host_008", "name": "Jordan", "isSuperhost": false, "badges": ["fast_responder"], "responseRate": 0.93, "responseTimeHours": 2 },
+    "moodTags": ["work", "solo"]
+  },
+  {
+    "id": "prop_rome_009",
+    "title": "Classic Home Steps from Historic Streets",
+    "location": {
+      "city": "Rome",
+      "country": "Italy",
+      "neighborhood": "Trastevere",
+      "lat": 41.889,
+      "lng": 12.466
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1502005097973-6a7082348e28?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1600&q=80"
+    ],
+    "rating": 4.58,
+    "reviewCount": 164,
+    "stayType": "entire_place",
+    "maxGuests": 4,
+    "bedrooms": 2,
+    "beds": 2,
+    "bathrooms": 1,
+    "amenities": ["wifi", "kitchen", "washer", "balcony"],
+    "pricing": { "currency": "EUR", "nightly": 139 },
+    "host": { "id": "host_009", "name": "Giulia", "isSuperhost": true, "badges": ["superhost"], "responseRate": 0.96, "responseTimeHours": 4 },
+    "moodTags": ["family", "couple"]
+  },
+  {
+    "id": "prop_dubai_010",
+    "title": "Luxury Tower Studio with Pool + Gym",
+    "location": {
+      "city": "Dubai",
+      "country": "United Arab Emirates",
+      "neighborhood": "Dubai Marina",
+      "lat": 25.078,
+      "lng": 55.138
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1549187774-b4e9b0445b41?auto=format&fit=crop&w=1600&q=80"
+    ],
+    "rating": 4.74,
+    "reviewCount": 133,
+    "stayType": "entire_place",
+    "maxGuests": 2,
+    "bedrooms": 0,
+    "beds": 1,
+    "bathrooms": 1,
+    "amenities": ["wifi", "aircon", "pool", "gym", "elevator"],
+    "pricing": { "currency": "AED", "nightly": 510 },
+    "host": { "id": "host_010", "name": "Omar", "isSuperhost": false, "badges": [], "responseRate": 0.9, "responseTimeHours": 6 },
+    "moodTags": ["couple", "solo"]
+  },
+  {
+    "id": "prop_delhi_011",
+    "title": "Family Home with Kitchen + Washer",
+    "location": {
+      "city": "New Delhi",
+      "country": "India",
+      "neighborhood": "Hauz Khas",
+      "lat": 28.553,
+      "lng": 77.194
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1493666438817-866a91353ca9?auto=format&fit=crop&w=1600&q=80"
+    ],
+    "rating": 4.49,
+    "reviewCount": 77,
+    "stayType": "entire_place",
+    "maxGuests": 6,
+    "bedrooms": 3,
+    "beds": 3,
+    "bathrooms": 2,
+    "amenities": ["wifi", "kitchen", "washer", "crib", "highchair"],
+    "pricing": { "currency": "INR", "nightly": 6900 },
+    "host": { "id": "host_011", "name": "Rhea", "isSuperhost": true, "badges": ["superhost", "fast_responder"], "responseRate": 0.98, "responseTimeHours": 1 },
+    "moodTags": ["family"]
+  },
+  {
+    "id": "prop_sydney_012",
+    "title": "Coastal Stay with Balcony and Coffee",
+    "location": {
+      "city": "Sydney",
+      "country": "Australia",
+      "neighborhood": "Bondi",
+      "lat": -33.891,
+      "lng": 151.276
+    },
+    "images": [
+      "https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1501183638710-841dd1904471?auto=format&fit=crop&w=1600&q=80",
+      "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1600&q=80"
+    ],
+    "rating": 4.83,
+    "reviewCount": 142,
+    "stayType": "entire_place",
+    "maxGuests": 2,
+    "bedrooms": 1,
+    "beds": 1,
+    "bathrooms": 1,
+    "amenities": ["wifi", "balcony", "coffee", "aircon"],
+    "pricing": { "currency": "AUD", "nightly": 189 },
+    "host": { "id": "host_012", "name": "Tahlia", "isSuperhost": false, "badges": ["fast_responder"], "responseRate": 0.94, "responseTimeHours": 2 },
+    "moodTags": ["solo", "couple"]
+  }
+]
